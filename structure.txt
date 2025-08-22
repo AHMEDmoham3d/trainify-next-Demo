@@ -1,0 +1,20 @@
+
+D:\trainify-next
+├── app
+├── jsconfig.json
+├── next-env.d.ts
+├── next.config.mjs
+├── node_modules
+├── package-lock.json
+├── package.json
+├── postcss.config.mjs
+├── public
+├── README.md
+├── structure.txt
+└── tsconfig.json
+
+directory: 3 file: 9
+
+
+
+[2K[1G
